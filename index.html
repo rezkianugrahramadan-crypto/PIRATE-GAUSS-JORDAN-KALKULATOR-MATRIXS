@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pirate Gauss-Jordan | Mechanical Engineering</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background-grid"></div>
+
+<header class="header">
+    <div class="logo">ME</div>
+    <div class="header-text">
+        <p>MECHANICAL ENGINEERING LAB</p>
+        <h1>PIRATE <span>GAUSS-JORDAN</span></h1>
+        <small>ENGINEERING MATRIX CALCULATOR</small>
+    </div>
+    <div class="gear">⚙</div>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <div>
+            <span class="tag">ENGINEERING MATHEMATICS</span>
+            <h2>PRECISION IN EVERY<br><span>CALCULATION.</span></h2>
+            <p>Perhitungan matriks Gauss-Jordan untuk kebutuhan teknik dan matematika.</p>
+        </div>
+        <div class="hero-icon">⚙</div>
+    </section>
+
+    <section class="panel">
+        <div class="panel-title">
+            <div>
+                <span class="section-label">01 / INPUT SYSTEM</span>
+                <h2>Pengaturan Matriks</h2>
+            </div>
+            <span class="online">● SYSTEM ONLINE</span>
+        </div>
+
+        <div class="settings">
+            <label>Jumlah Baris
+                <input type="number" id="rows" min="1" max="100" value="3">
+            </label>
+
+            <label>Jumlah Kolom
+                <input type="number" id="cols" min="1" max="100" value="3">
+            </label>
+
+            <label>Metode Perhitungan
+                <select id="method">
+                    <option value="rref">RREF</option>
+                    <option value="spl">Sistem Persamaan Linear (SPL)</option>
+                    <option value="inverse">Matriks Invers</option>
+                </select>
+            </label>
+        </div>
+
+        <div class="buttons">
+            <button id="makeTable" class="btn secondary">BUAT TABEL</button>
+            <button id="addRow" class="btn">+ BARIS</button>
+            <button id="removeRow" class="btn">− BARIS</button>
+            <button id="addCol" class="btn">+ KOLOM</button>
+            <button id="removeCol" class="btn">− KOLOM</button>
+            <button id="example" class="btn">CONTOH</button>
+            <button id="clear" class="btn danger">RESET</button>
+        </div>
+
+        <div class="info">
+            Masukkan angka langsung ke dalam tabel. Gunakan angka negatif dan desimal jika diperlukan.
+            Untuk SPL, kolom terakhir merupakan konstanta.
+        </div>
+
+        <div id="inputTable" class="table-wrap"></div>
+
+        <button id="calculate" class="calculate">
+            ⚙ MULAI PERHITUNGAN
+        </button>
+
+        <p id="message"></p>
+    </section>
+
+    <section class="panel">
+        <div class="panel-title">
+            <div>
+                <span class="section-label">02 / MATRIX OUTPUT</span>
+                <h2>Matriks Awal dan Hasil</h2>
+            </div>
+        </div>
+        <div id="initial" class="empty">Matriks awal akan ditampilkan di sini.</div>
+        <div id="result"></div>
+    </section>
+
+    <section class="panel">
+        <div class="panel-title">
+            <div>
+                <span class="section-label">03 / CALCULATION PROCESS</span>
+                <h2>Langkah Operasi Baris</h2>
+            </div>
+            <span id="stepCount" class="online">0 LANGKAH</span>
+        </div>
+        <div id="steps" class="empty">
+            Langkah perhitungan akan ditampilkan di sini.
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-line"></div>
+        <p>MECHANICAL ENGINEERING • MATHEMATICS LAB</p>
+        <small>PIRATE GAUSS-JORDAN CALCULATOR</small>
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
